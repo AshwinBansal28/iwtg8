@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Specificity Demo</title>
+
+  <style>
+    /* Element selector */
+    p {
+      color: black;     /* Lowest priority */
+      font-size: 16px;
+    }
+
+    /* Class selector */
+    .highlight {
+      color: rgb(255, 0, 128);  /* Pink */
+      font-weight: bold;        /* Corrected (bold) */
+    }
+
+    /* ID selector */
+    #special {
+      color: orange;  /* Orange */
+      font-style: italic;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1 id="page-title">Welcome to My WebPage</h1>
+    <p>This paragraph is styled with <mark>element selector</mark> (Yellow mark).</p>
+  </header>
+
+  <div class="blog-section">
+    <h2 class="highlight">First Blog Post (class selector → pink)</h2>
+
+    <p id="special">This text is styled with an <mark>ID selector</mark> (orange).</p>
+
+    <p class="highlight">This text uses a <mark>class selector</mark> (pink).</p>
+
+    <p style="
+      color: red;
+      text-decoration: underline;
+      text-decoration-style: dashed;
+      font-size: large;
+      font-style: italic;">
+      This paragraph uses <mark>inline CSS</mark> (red overrides everything).
+    </p>
+  </div>
+
+</body>
+</html>

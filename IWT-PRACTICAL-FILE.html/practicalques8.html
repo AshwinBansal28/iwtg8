@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Minimal Blog — Internal & External CSS Demo</title>
+
+  <!-- External stylesheet for global, reusable styles -->
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Internal (page-specific) styles: small overrides and demonstration of cascade -->
+  <style>
+    /* Page-specific theme tweak: slightly different header color for this page */
+    :root {
+      --header-bg: linear-gradient(90deg, rgba(44,62,80,1), rgba(67,100,130,1));
+    }
+
+    /* Make the featured post title larger on this page */
+    .featured .post-title {
+      font-size: 2.1rem;
+      letter-spacing: -0.5px;
+    }
+
+    /* Page-specific utility: a thin border around article cards on this page */
+    main article { border: 1px solid rgba(0,0,0,0.06); }
+
+    /* Demonstrate internal style overriding an external one using specificity */
+    footer { background: rgba(20,20,30,0.96); color: #ddd; }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <h1 class="site-title">Minimal Blog</h1>
+      <nav class="site-nav">
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Writing</a>
+        <a href="#">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="hero">
+    <div class="wrap">
+      <h2 class="hero-title">Thoughts on design, code & coffee</h2>
+      <p class="hero-sub">A small collection of notes, tutorials and experiments.</p>
+    </div>
+  </div>
+
+  <main class="wrap site-grid">
+    <section class="content">
+      <article class="post featured">
+        <h3 class="post-title">Featured: Styling the Modern Web</h3>
+        <p class="post-meta">By Ashwin · Nov 19, 2025 · 6 min read</p>
+        <p class="post-excerpt">In this article we explore practical CSS techniques for layout, forms, and responsive design — balancing aesthetics with performance.</p>
+        <a class="btn" href="#">Read more</a>
+      </article>
+
+      <article class="post">
+        <h3 class="post-title">A short guide to CSS variables</h3>
+        <p class="post-meta">Nov 10, 2025 · 3 min</p>
+        <p class="post-excerpt">CSS custom properties let you create a themeable system — here are some patterns that scale well.</p>
+        <a class="btn ghost" href="#">Read more</a>
+      </article>
+
+      <article class="post">
+        <h3 class="post-title">Accessible forms — checklist</h3>
+        <p class="post-meta">Oct 28, 2025 · 4 min</p>
+        <p class="post-excerpt">Accessible forms are faster to use and reduce friction. Check these simple rules when building a form.</p>
+        <a class="btn" href="#">Read more</a>
+      </article>
+    </section>
+
+    <aside class="sidebar">
+      <div class="card">
+        <h4>About the author</h4>
+        <p>Designer & developer. Writes about front-end patterns, CSS and building delightful interfaces.</p>
+      </div>
+
+      <div class="card">
+        <h4>Popular tags</h4>
+        <div class="tags">
+          <a class="tag">CSS</a>
+          <a class="tag">Design</a>
+          <a class="tag">Accessibility</a>
+          <a class="tag">JavaScript</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <h4>Subscribe</h4>
+        <form class="subscribe">
+          <label class="sr-only" for="email">Email</label>
+          <input id="email" type="email" placeholder="Your email" />
+          <button class="btn small" type="submit">Subscribe</button>
+        </form>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>© 2025 Minimal Blog </p>
+      <nav class="foot-nav">
+      </nav>
+    </div>
+  </footer>
+
+  <!-- Small script only for demo: toggles a dark class to show how themes can be switched -->
+  <script>
+    // This demo script is optional and only there to showcase dynamic changes that interact
+    // with CSS (for example theme toggling). Not required for CSS behavior itself.
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 't') document.documentElement.classList.toggle('alt-theme');
+    });
+  </script>
+</body>
+</html>
+
+

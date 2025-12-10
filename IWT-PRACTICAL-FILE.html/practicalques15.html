@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+.container {
+  max-width: 800px;   
+  min-width: 300px;   
+  margin: auto;
+  padding: 20px;
+  background: lightblue;
+}
+
+.box {
+  background: white;
+  padding: 20px;
+  border: 2px solid #333;
+}
+
+@media (max-width: 600px) {
+  .box {
+    font-size: 14px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+  <div class="box">Responsive Box Using min-width & max-width</div>
+</div>
+
+</body>
+</html>

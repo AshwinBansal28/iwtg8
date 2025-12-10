@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+nav {
+  display: flex;
+  justify-content: space-between; /* space between logo & links */
+  align-items: center;             /* vertically center items */
+  padding: 10px 20px;
+  background: black;
+  color: white;
+}
+
+nav ul {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  nav {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="logo">MySite</div>
+
+  <ul>
+    <li><a href="https://www.chitkara.edu.in/">Home</a></li>
+    <li><a href="https://www.chitkara.edu.in/can/">Alumini</a></li>
+    <li><a href="https://www.chitkara.edu.in/request-for-document/">Request Documents</a></li>
+  </ul>
+</nav>
+
+</body>
+</html>
